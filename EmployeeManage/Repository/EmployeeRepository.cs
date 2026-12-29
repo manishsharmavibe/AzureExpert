@@ -8,7 +8,7 @@ namespace EmployeeManage.Repository
 {
     new Employee { Id = 1,EmployeeCode=101, FirstName = "Manish", LastName = "Sharma", Email = "manishkumarsharma0911@gmail.com" },
     new Employee { Id = 2,EmployeeCode=102, FirstName = "Asha", LastName = "Patil", Email = "asha12.patil@example.com" },
-    new Employee { Id = 3,EmployeeCode=103, FirstName = "Ravi", LastName = "Kumar", Email = "ravi.kumar@example.com" }
+    new Employee { Id = 3,EmployeeCode=103, FirstName = "Ravi", LastName = "Kumar", Email = "raviTeja.kumar@example.com" }
 };
         public Employee GetEmployeeById(int Code)
         {
